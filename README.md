@@ -1,5 +1,3 @@
-# fraud-risk-analytics
-Explainable fraud risk analysis and investigation prioritisation using business analytics and AI-assisted problem solving
 # Fraud Risk Analytics & Investigation Prioritisation
 
 **Girish Ramachandran | Operations Strategy · Business Analytics · AI-Assisted Problem Solving**
