@@ -28,6 +28,9 @@ The recovered workbook contains no transactions belonging to the 300 known-fraud
 
 ### Transaction composition
 
+<img width="1600" height="1512" alt="Txn composition" src="https://github.com/user-attachments/assets/07e15559-730e-4dd3-9291-1bd33e858609" />
+
+
 | Transaction type | Attempts | Share of attempts |
 |---|---:|---:|
 | Card payment | 429,721 | 63.75% |
@@ -82,6 +85,9 @@ BAR could be computed for 6,260 accounts (81.07%), and DER for 4,366 (56.54%). T
 **Currency normalisation caveat:** the cached standard-amount field equals the stored transaction amount multiplied by the FX rate for every row. The accompanying schema describes amounts as integer minor units, so confirm whether the workbook's input amount was already converted using the currency exponent. Until that is reconciled, use these distributions only as a reconstruction of the cached workbook, not a verified USD-denominated result across different currency exponents.
 
 ## Original reported investigation funnel
+
+<img width="1600" height="1192" alt="Funnel" src="https://github.com/user-attachments/assets/7b6d40ad-4c7a-4d9f-ba70-55f2ad5506bc" />
+
 
 | Stage | Count | Interpretation |
 |---|---:|---|
